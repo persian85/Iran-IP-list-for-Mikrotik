@@ -1,4 +1,4 @@
-#Last update: Fri Dec  4 11:43:28 UTC 2026
+#Last update: Sat Dec  5 04:48:27 UTC 2026
 /ip firewall address-list remove [/ip firewall address-list find list=IRAN-IP]
 /ip firewall address-list
 :do { add address=5.160.0.0/16 list=IRAN-IP} on-error={}
